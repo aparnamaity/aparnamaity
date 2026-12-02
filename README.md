@@ -25,6 +25,8 @@
 <li><strong>GitHub:</strong> <a href="https://github.com/aparnamaity">@aparnamaity</a></li>
 </ul>
 </td>
+<td width="40%" align="center" valign="top">
+  <img src="assets/aparna-terminal.svg" width="320" alt="Aparna's terminal card"/>
 </td>
 </tr>
 </table>

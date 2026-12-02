@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 500" width="400" height="500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aparna Maity terminal card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1250"/>
+      <stop offset="1" stop-color="#6d3894"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="392" height="492" rx="28" fill="url(#bg)" stroke="#a66ccf" stroke-width="3"/>
+
+  <path d="M82 28a24 24 0 1 0 18 42a19 19 0 1 1 -18 -42z" fill="#f7d44c"/>
+  <g fill="#ffe27a">
+    <path d="M300 40l4 9l9 4l-9 4l-4 9l-4-9l-9-4l9-4z">
+      <animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M345 70l2.5 6l6 2.5l-6 2.5l-2.5 6l-2.5-6l-6-2.5l6-2.5z">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="160" cy="45" r="2"/>
+    <circle cx="250" cy="70" r="2"/>
+  </g>
+
+  <rect x="24" y="100" width="352" height="320" rx="14" fill="#140a24" stroke="#8d5bb8" stroke-width="2"/>
+  <path d="M24 114a14 14 0 0 1 14 -14h324a14 14 0 0 1 14 14v22h-352z" fill="#2b1646"/>
+  <circle cx="46" cy="118" r="6" fill="#ff6b8b"/>
+  <circle cx="66" cy="118" r="6" fill="#ffd166"/>
+  <circle cx="86" cy="118" r="6" fill="#7ee0b0"/>
+  <text x="200" y="122" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#b99ad6">aparna.py</text>
+
+  <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e9dcff">
+    <text x="44" y="172" opacity="0">python aparna.py
+      <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.3s" fill="freeze"/></text>
+
+    <text x="44" y="208" opacity="0"><tspan fill="#ff8fc0">name</tspan> = <tspan fill="#9be8c8">"Aparna Maity"</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="0.9s" fill="freeze"/></text>
+
+    <text x="44" y="238" opacity="0"><tspan fill="#ff8fc0">role</tspan> = <tspan fill="#9be8c8">"Aspiring AI/ML Engineer"</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.4s" fill="freeze"/></text>
+
+    <text x="44" y="268" opacity="0"><tspan fill="#ff8fc0">city</tspan> = <tspan fill="#9be8c8">"Kolkata, India"</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.9s" fill="freeze"/></text>
+
+    <text x="44" y="298" opacity="0"><tspan fill="#ff8fc0">stack</tspan> = [<tspan fill="#9be8c8">"Python"</tspan>]
+      <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.4s" fill="freeze"/></text>
+
+    <text x="44" y="328" opacity="0"><tspan fill="#ff8fc0">learning</tspan> = [<tspan fill="#9be8c8">"FastAPI"</tspan>, <tspan fill="#9be8c8">"AI/ML"</tspan>]
+      <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.9s" fill="freeze"/></text>
+
+    <rect x="44" y="362" width="8" height="15" fill="#f7d44c" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="1s" begin="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13" font-weight="700" text-anchor="middle">
+    <rect x="90" y="446" width="220" height="30" rx="15" fill="#e6cfff" opacity="0.3"/>
+    <text x="200" y="466" fill="#fff">&lt;code&gt; learn. build. repeat. &lt;/code&gt;</text>
+  </g>
+</svg>

@@ -44,7 +44,7 @@
       <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.4s" fill="freeze"/></text>
 
     <text x="44" y="328" opacity="0"><tspan fill="#ff8fc0">learning</tspan> = [<tspan fill="#9be8c8">"Prompt Engineering"</tspan>, <tspan fill="#9be8c8">"AI/ML"</tspan>,
-     <br> <tspan fill="#9be8c8">"FastAPI"</tspan>]
+     <tspan fill="#9be8c8">"FastAPI"</tspan>]
       <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.9s" fill="freeze"/></text>
 
     <rect x="44" y="362" width="8" height="15" fill="#f7d44c" opacity="0">

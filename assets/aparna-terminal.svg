@@ -40,7 +40,8 @@
     <text x="44" y="268" opacity="0"><tspan fill="#ff8fc0">city</tspan> = <tspan fill="#9be8c8">"Kolkata, India"</tspan>
       <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="1.9s" fill="freeze"/></text>
 
-    <text x="44" y="298" opacity="0"><tspan fill="#ff8fc0">stack</tspan> = [<tspan fill="#9be8c8">"Python"</tspan>]
+    <text x="44" y="298" opacity="0"><tspan fill="#ff8fc0">stack</tspan> = [<tspan fill="#9be8c8">"Python"</tspan>,
+      <tspan fill="#9be8c8">"C"</tspan>]
       <animate attributeName="opacity" from="0" to="1" dur="0.01s" begin="2.4s" fill="freeze"/></text>
 
     <text x="44" y="328" opacity="0"><tspan fill="#ff8fc0">learning</tspan> = [<tspan fill="#9be8c8">"Prompt Engineering"</tspan>, 
